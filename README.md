@@ -3,7 +3,7 @@
 
 ## 👋 Hi! My name is Catherine ♡
 
-#### Currently I work as a casual academic at the University of New South Wales (UNSW). Recently, I graduated from UNSW with a Bachelor's in Computer Science (with Distinction) and Commerce.
+#### Currently I'm working as a graduate software engineer. I previously worked as a casual academic at UNSW.
 
 *Visit my web portfolio [here](https://catherineliu.vercel.app/)*
 ![alt text](main.png)
